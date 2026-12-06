@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmet Enes Güntekin — Kişisel Portföy & Dijital Özgeçmiş</title>
+    <meta
+      name="description"
+      content="Işık Üniversitesi Bilgisayar Programcılığı mezunu Ahmet Enes Güntekin'in yazılım geliştirme, yapay zekâ, oyun geliştirme projeleri ve dijital özgeçmişi."
+    />
+    <meta
+      name="keywords"
+      content="Ahmet Enes Güntekin, Bilgisayar Programcılığı, Junior Developer, AI Creator, Oyun Geliştirme, Portföy, Özgeçmiş, İstanbul"
+    />
+    <meta name="author" content="Ahmet Enes Güntekin" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.ahmetenesguntekin.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="Ahmet Enes Güntekin" />
+    <meta property="og:url" content="https://www.ahmetenesguntekin.com/" />
+    <meta property="og:title" content="Ahmet Enes Güntekin — Kişisel Portföy & Dijital Özgeçmiş" />
+    <meta
+      property="og:description"
+      content="Işık Üniversitesi Bilgisayar Programcılığı mezunu Ahmet Enes Güntekin'in yazılım geliştirme, yapay zekâ, oyun geliştirme projeleri ve dijital özgeçmişi."
+    />
+    <meta property="og:image" content="/images/profile/profil.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ahmet Enes Güntekin — Kişisel Portföy & Dijital Özgeçmiş" />
+    <meta
+      name="twitter:description"
+      content="Bilgisayar Programcılığı mezunu Ahmet Enes Güntekin'in yazılım, yapay zekâ ve oyun geliştirme portföyü."
+    />
+    <meta name="twitter:image" content="/images/profile/profil.jpg" />
+
+    <!-- Fonts: Outfit (Display) + Plus Jakarta Sans (Body) + JetBrains Mono (Tabular) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ahmet Enes Güntekin",
+        "url": "https://www.ahmetenesguntekin.com",
+        "email": "mailto:ahmetenesguntekin5@gmail.com",
+        "telephone": "+905525631561",
+        "jobTitle": "Bilgisayar Programcılığı Mezunu · Junior Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "İstanbul",
+          "addressCountry": "TR"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Işık Üniversitesi"
+        },
+        "sameAs": [
+          "https://github.com/ahmetenesguntekin5-maker",
+          "https://www.instagram.com/enes_gntkn1903/?hl=en",
+          "https://www.linkedin.com/in/ahmet-enes-g%C3%BCntekin-21a362295/"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('aeg_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F9FB] text-slate-900 dark:bg-[#070A12] dark:text-slate-100 antialiased selection:bg-blue-600/20 selection:text-blue-700 dark:selection:bg-violet-500/30 dark:selection:text-violet-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

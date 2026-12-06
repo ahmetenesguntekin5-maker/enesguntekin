@@ -1,0 +1,6 @@
+{
+  "name": "Ahmet Enes Güntekin — Kişisel Portföy & Dijital Özgeçmiş",
+  "description": "Bilgisayar Programcılığı mezunu Ahmet Enes Güntekin'in yazılım, yapay zekâ, oyun geliştirme ve dijital medya çalışmalarını içeren kişisel portföy web sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
